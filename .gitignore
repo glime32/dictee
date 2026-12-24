@@ -1,0 +1,6 @@
+target
+vendor/vk
+vendor/sp
+vendor/*.tgz
+c.txt
+build.log
