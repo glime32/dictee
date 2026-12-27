@@ -11,6 +11,8 @@ Meta+M, je parle, je me tais : le texte est collé. La voix est reconnue sur mon
 
 ## Installer
 
+**Télécharger :** [dernière version](https://github.com/glime32/dictee/releases/latest), déjà compilé pour Linux x86-64.
+
 ```sh
 git clone https://github.com/glime32/dictee
 cd dictee

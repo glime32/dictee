@@ -13,6 +13,8 @@ It listens for **French**. The interface is in French.
 
 ## Install
 
+**Download:** [latest release](https://github.com/glime32/dictee/releases/latest), built for Linux x86-64.
+
 ```sh
 git clone https://github.com/glime32/dictee
 cd dictee
